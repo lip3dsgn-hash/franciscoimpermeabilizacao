@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Francisco Impermeabilizações · Natal, RN</title>
-<meta name="description" content="Impermeabilização de lajes, caixas d'água, terraços, piscinas e banheiros em Natal. Manta asfáltica e MC-Proof Multi. Peça seu orçamento pelo WhatsApp.">
+<meta name="description" content="Impermeabilização de lajes, reservatórios, calhas e piscinas em Natal. Manta asfáltica, argamassa polimérica e membrana acrílica. Peça seu orçamento pelo WhatsApp.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0f1720">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f1720'/%3E%3Cpath d='M32 12c8 11 14 19 14 26a14 14 0 0 1-28 0c0-7 6-15 14-26z' fill='%23f2c230'/%3E%3C/svg%3E">
@@ -182,8 +182,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 .camadas .det{display:block;color:var(--tinta-2);font-size:15px;margin-top:6px;max-height:0;overflow:hidden;opacity:0;transition:max-height .45s var(--ease),opacity .3s}
 .camadas button.ativa .det,.camadas button:hover .det{max-height:90px;opacity:1}
 
-.sistemas2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3);margin-top:var(--s7)}
-.sis-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--escuro);color:#fff;min-height:380px}
+.sistemas2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3);margin-top:var(--s7)}
+.sis-card{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;background:var(--escuro);color:#fff}
+.sis-card .foto{aspect-ratio:4/3}
 .sis-card .foto{overflow:hidden;position:relative}
 .sis-card .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .sis-card .txt{padding:var(--s4);display:flex;flex-direction:column}
@@ -365,7 +366,7 @@ footer{background:var(--escuro);color:var(--claro-2);border-top:1px solid var(--
   <div class="in">
     <span class="tag mono ver">Impermeabilização · Natal / RN</span>
     <h1 id="h1" style="--atraso:250ms">Infiltração resolvida <em>de vez.</em></h1>
-    <p class="lead ver" style="--i:4">Lajes, caixas d'água, terraços, piscinas e banheiros. O sistema certo para cada área, aplicado por equipe própria, com segurança e durabilidade em cada serviço.</p>
+    <p class="lead ver" style="--i:4">Lajes, reservatórios, calhas e piscinas. O sistema certo para cada área, aplicado por equipe própria, com segurança e durabilidade em cada serviço.</p>
     <div class="acoes ver" style="--i:5">
       <a class="botao amarelo" href="#orcamento">Pedir orçamento <span class="seta">→</span></a>
       <a class="botao linha" href="#sistema">Ver o sistema</a>
@@ -374,9 +375,9 @@ footer{background:var(--escuro);color:var(--claro-2);border-top:1px solid var(--
   <div class="ficha">
     <dl class="in">
       <div class="ver"><dt>Sistema 01</dt><dd>Manta asfáltica 4 mm</dd></div>
-      <div class="ver" style="--i:1"><dt>Sistema 02</dt><dd>MC-Proof Multi</dd></div>
-      <div class="ver" style="--i:2"><dt>Execução</dt><dd>Equipe própria</dd></div>
-      <div class="ver" style="--i:3"><dt>Entrega</dt><dd>Com garantia</dd></div>
+      <div class="ver" style="--i:1"><dt>Sistema 02</dt><dd>Argamassa polimérica</dd></div>
+      <div class="ver" style="--i:2"><dt>Sistema 03</dt><dd>Membrana acrílica</dd></div>
+      <div class="ver" style="--i:3"><dt>Execução</dt><dd>Equipe própria</dd></div>
     </dl>
   </div>
 </section>
@@ -406,12 +407,10 @@ footer{background:var(--escuro);color:var(--claro-2);border-top:1px solid var(--
       <p class="ver">Do telhado à piscina, cada área recebe o sistema indicado para ela.</p>
     </div>
     <ul class="lista">
-      <li class="ver" data-img="img/manta.jpg" data-leg="Laje"><span class="n mono">02.1</span><div class="mini"><img src="img/manta.jpg" alt="" loading="lazy"></div><h3>Lajes e coberturas</h3><p>Onde a chuva bate direto e a infiltração começa.</p><div class="sis mono"><small>Sistema</small>Manta asfáltica</div><a href="#orcamento" data-servico="Laje / cobertura">Orçar →</a></li>
-      <li class="ver" data-img="img/caixa.jpg" data-leg="Caixa d'água"><span class="n mono">02.2</span><div class="mini"><img src="img/caixa.jpg" alt="" loading="lazy"></div><h3>Caixas d'água</h3><p>Proteção contra vazamentos na caixa elevada ou no reservatório.</p><div class="sis mono"><small>Sistema</small>Manta ou MC-Proof</div><a href="#orcamento" data-servico="Caixa d'água">Orçar →</a></li>
-      <li class="ver" data-img="img/terraco.jpg" data-leg="Terraço"><span class="n mono">02.3</span><div class="mini"><img src="img/terraco.jpg" alt="" loading="lazy"></div><h3>Terraços e varandas</h3><p>Áreas abertas que pegam sol e chuva o ano todo.</p><div class="sis mono"><small>Sistema</small>MC-Proof Multi</div><a href="#orcamento" data-servico="Terraço / varanda">Orçar →</a></li>
-      <li class="ver" data-img="img/calha.jpg" data-leg="Calha"><span class="n mono">02.4</span><div class="mini"><img src="img/calha.jpg" alt="" loading="lazy"></div><h3>Marquises e calhas</h3><p>Onde a água acumula e a goteira aparece.</p><div class="sis mono"><small>Sistema</small>Manta ou MC-Proof</div><a href="#orcamento" data-servico="Marquise / calha">Orçar →</a></li>
-      <li class="ver" data-img="img/aplicacao.jpg" data-leg="Piscina"><span class="n mono">02.5</span><div class="mini"><img src="img/aplicacao.jpg" alt="" loading="lazy"></div><h3>Piscinas</h3><p>Para a piscina parar de perder água.</p><div class="sis mono"><small>Sistema</small>MC-Proof Multi</div><a href="#orcamento" data-servico="Piscina">Orçar →</a></li>
-      <li class="ver" data-img="img/aplicacao.jpg" data-leg="Área fria"><span class="n mono">02.6</span><div class="mini"><img src="img/aplicacao.jpg" alt="" loading="lazy"></div><h3>Banheiros e áreas frias</h3><p>Box, cozinha e área de serviço, antes do piso.</p><div class="sis mono"><small>Sistema</small>MC-Proof Multi</div><a href="#orcamento" data-servico="Banheiro / área fria">Orçar →</a></li>
+      <li class="ver" data-img="img/manta.jpg" data-leg="Laje"><span class="n mono">02.1</span><div class="mini"><img src="img/manta.jpg" alt="" loading="lazy"></div><h3>Lajes</h3><p>Onde a chuva bate direto e a infiltração começa.</p><div class="sis mono"><small>Sistema</small>Manta asfáltica</div><a href="#orcamento" data-servico="Laje">Orçar →</a></li>
+      <li class="ver" data-img="img/caixa.jpg" data-leg="Reservatório"><span class="n mono">02.2</span><div class="mini"><img src="img/caixa.jpg" alt="" loading="lazy"></div><h3>Reservatórios</h3><p>Superior e inferior: caixa d'água elevada e cisterna.</p><div class="sis mono"><small>Sistema</small>Argamassa polimérica</div><a href="#orcamento" data-servico="Reservatório">Orçar →</a></li>
+      <li class="ver" data-img="img/calha.jpg" data-leg="Calha"><span class="n mono">02.3</span><div class="mini"><img src="img/calha.jpg" alt="" loading="lazy"></div><h3>Calhas</h3><p>Onde a água acumula e a goteira aparece.</p><div class="sis mono"><small>Sistema</small>Manta ou membrana</div><a href="#orcamento" data-servico="Calha">Orçar →</a></li>
+      <li class="ver" data-img="img/aplicacao.jpg" data-leg="Piscina"><span class="n mono">02.4</span><div class="mini"><img src="img/aplicacao.jpg" alt="" loading="lazy"></div><h3>Piscinas</h3><p>Para a piscina parar de perder água.</p><div class="sis mono"><small>Sistema</small>Membrana acrílica</div><a href="#orcamento" data-servico="Piscina">Orçar →</a></li>
     </ul>
   </div>
   <div id="flutua" aria-hidden="true"><img src="img/manta.jpg" alt=""><span class="mono">Laje</span></div>
@@ -463,8 +462,9 @@ footer{background:var(--escuro);color:var(--claro-2);border-top:1px solid var(--
     </div>
 
     <div class="sistemas2">
-      <article class="sis-card ver"><div class="foto rev"><img src="img/macarico.jpg" alt="Aplicação de manta asfáltica com maçarico" loading="lazy"></div><div class="txt"><small class="mono">Sistema 01</small><h3>Manta asfáltica 4 mm</h3><p>Manta com estruturante de poliéster, soldada no maçarico. Para áreas que pedem alta resistência.</p><dl class="mono"><div><dt>Aplicação</dt><dd>Maçarico</dd></div><div><dt>Indicado</dt><dd>Lajes · caixas d'água</dd></div></dl></div></article>
-      <article class="sis-card ver" style="--i:1"><div class="foto rev"><img src="img/aplicacao.jpg" alt="Aplicação de impermeabilizante com rolo" loading="lazy"></div><div class="txt"><small class="mono">Sistema 02 · O coringa</small><h3>MC-Proof Multi</h3><p>Impermeabilizante flexível aplicado em demãos, que forma uma camada contínua, sem emendas.</p><dl class="mono"><div><dt>Aplicação</dt><dd>Rolo · trincha</dd></div><div><dt>Indicado</dt><dd>Terraços · piscinas · banheiros</dd></div></dl></div></article>
+      <article class="sis-card ver"><div class="foto rev"><img src="img/macarico.jpg" alt="Aplicação de manta asfáltica com maçarico" loading="lazy"></div><div class="txt"><small class="mono">Sistema 01</small><h3>Manta asfáltica</h3><p>Manta com estruturante de poliéster, soldada no maçarico. Para áreas que pedem alta resistência.</p><dl class="mono"><div><dt>Aplicação</dt><dd>Maçarico</dd></div><div><dt>Indicado</dt><dd>Lajes · calhas</dd></div></dl></div></article>
+      <article class="sis-card ver" style="--i:1"><div class="foto rev"><img src="img/caixa.jpg" alt="Reservatório impermeabilizado" loading="lazy"></div><div class="txt"><small class="mono">Sistema 02</small><h3>Argamassa polimérica</h3><p>Revestimento cimentício que acompanha a estrutura e resiste à água sob pressão.</p><dl class="mono"><div><dt>Aplicação</dt><dd>Trincha · desempenadeira</dd></div><div><dt>Indicado</dt><dd>Reservatórios</dd></div></dl></div></article>
+      <article class="sis-card ver" style="--i:2"><div class="foto rev"><img src="img/aplicacao.jpg" alt="Aplicação de membrana acrílica com rolo" loading="lazy"></div><div class="txt"><small class="mono">Sistema 03</small><h3>Membrana acrílica</h3><p>Camada flexível e contínua, aplicada em demãos, sem emendas.</p><dl class="mono"><div><dt>Aplicação</dt><dd>Rolo · trincha</dd></div><div><dt>Indicado</dt><dd>Piscinas · calhas</dd></div></dl></div></article>
     </div>
   </div>
 </section>
@@ -474,10 +474,10 @@ footer{background:var(--escuro);color:var(--claro-2);border-top:1px solid var(--
     <div class="prancha">
       <span class="idx mono ver"><b>04</b>Obras</span>
       <h2 id="ob-t">Finalizado <em>mais uma obra.</em></h2>
-      <p class="ver">Acompanhe as obras do dia a dia no Instagram <a href="https://www.instagram.com/mundo_da_impermeabilizacao/" target="_blank" rel="noopener">@mundo_da_impermeabilizacao</a>.</p>
+      <p class="ver">Acompanhe as obras do dia a dia no Instagram <a href="https://www.instagram.com/mundo_da_impermeabilizacao_/" target="_blank" rel="noopener">@mundo_da_impermeabilizacao_</a>.</p>
     </div>
     <div class="galeria">
-      <figure class="g1 rev"><img src="img/terraco.jpg" alt="Terraço impermeabilizado" loading="lazy"><figcaption class="mono"><span>Terraço · Natal</span><span>MC-Proof</span></figcaption></figure>
+      <figure class="g1 rev"><img src="img/terraco.jpg" alt="Terraço impermeabilizado" loading="lazy"><figcaption class="mono"><span>Terraço · Natal</span><span>Finalizado</span></figcaption></figure>
       <figure class="g2 rev"><img src="img/manta.jpg" alt="Manta asfáltica aplicada em jardineira" loading="lazy"><figcaption class="mono"><span>Jardineira</span><span>Manta</span></figcaption></figure>
       <figure class="g3 rev"><img src="img/calha.jpg" alt="Calha impermeabilizada" loading="lazy"><figcaption class="mono"><span>Calha</span><span>Finalizado</span></figcaption></figure>
       <figure class="g4 rev"><img src="img/caixa.jpg" alt="Caixa d'água impermeabilizada" loading="lazy"><figcaption class="mono"><span>Caixa d'água</span><span>Finalizado</span></figcaption></figure>
@@ -511,7 +511,7 @@ footer{background:var(--escuro);color:var(--claro-2);border-top:1px solid var(--
       <p class="ver">Conte o que está acontecendo. A mensagem chega pronta no nosso WhatsApp e, se puder, mande as fotos em seguida.</p>
       <div class="canais ver">
         <a href="https://wa.me/5584999471008" target="_blank" rel="noopener"><span class="mono">WhatsApp</span>(84) 99947-1008</a>
-        <a href="https://www.instagram.com/mundo_da_impermeabilizacao/" target="_blank" rel="noopener"><span class="mono">Instagram</span>@mundo_da_impermeabilizacao</a>
+        <a href="https://www.instagram.com/mundo_da_impermeabilizacao_/" target="_blank" rel="noopener"><span class="mono">Instagram</span>@mundo_da_impermeabilizacao_</a>
         <a href="#orcamento"><span class="mono">Atendimento</span>Natal e região</a>
       </div>
     </div>
@@ -523,7 +523,7 @@ footer{background:var(--escuro);color:var(--claro-2);border-top:1px solid var(--
         <div class="campo cheio"><label for="servico">Área a impermeabilizar</label>
           <select id="servico" name="servico">
             <option value="">Escolha uma opção</option>
-            <option>Laje / cobertura</option><option>Caixa d'água</option><option>Terraço / varanda</option><option>Marquise / calha</option><option>Piscina</option><option>Banheiro / área fria</option><option>Outro</option>
+            <option>Laje</option><option>Reservatório</option><option>Calha</option><option>Piscina</option><option>Outro</option>
           </select><p class="erro" id="e-servico"></p></div>
         <div class="campo cheio"><label for="msg">Descrição do problema (opcional)</label><textarea id="msg" name="msg" placeholder="Ex.: goteira na sala quando chove, laje de uns 40 m²..."></textarea></div>
       </div>
@@ -539,13 +539,13 @@ footer{background:var(--escuro);color:var(--claro-2);border-top:1px solid var(--
 <footer>
   <div class="in rod mono">
     <span>© <span id="ano">2026</span> Francisco Impermeabilizações · Natal / RN</span>
-    <span><a href="https://www.instagram.com/mundo_da_impermeabilizacao/" target="_blank" rel="noopener">Instagram</a> · <a href="https://wa.me/5584999471008" target="_blank" rel="noopener">WhatsApp</a></span>
+    <span><a href="https://www.instagram.com/mundo_da_impermeabilizacao_/" target="_blank" rel="noopener">Instagram</a> · <a href="https://wa.me/5584999471008" target="_blank" rel="noopener">WhatsApp</a></span>
   </div>
 </footer>
 
 <a class="zap" id="zap" href="https://wa.me/5584999471008" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.2 1.3Z"/></svg><span>Orçamento</span></a>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Francisco Impermeabilizações","telephone":"+55 84 99947-1008","areaServed":"Natal, RN","sameAs":["https://www.instagram.com/mundo_da_impermeabilizacao/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Francisco Impermeabilizações","telephone":"+55 84 99947-1008","areaServed":"Natal, RN","sameAs":["https://www.instagram.com/mundo_da_impermeabilizacao_/"]}</script>
 <script>
 (function(){
   var root = document.documentElement, body = document.body;
